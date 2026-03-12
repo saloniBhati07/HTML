@@ -1,0 +1,13 @@
+#eg1{
+    width: 400px;
+    height: 400px;
+    background-color: pink;
+}
+#eg2{
+    width: 400px;
+    height: 400px;
+    background-image:url(https://d2j6dbq0eux0bg.cloudfront.net/images/66610504/2636936256.jpg) ;
+    background-repeat: repeat-x;
+    background-size: 200px 200px;
+ background-position: center;
+}

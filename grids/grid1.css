@@ -1,0 +1,133 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+#container{
+    width: 600px;
+    border:1px;
+    display: grid;
+    grid-template-rows: 100px 100px 100px 100px 100px 100px 100px 100px; 
+      grid-template-columns: 100px 100px 100px 100px 100px 100px;
+       /* grid-template-areas: "a b c"
+       "z d d z e"
+       ""; */
+       background-color: beige;
+
+
+       gap:5px;
+}
+#box1{
+    background-color:blue;
+    /* grid-area: a; */
+
+}
+#box2{
+    background-color: blue;
+     /* grid-area: b; */
+}
+#box3{
+    background-color: blue;
+ /* grid-area: c; */
+}
+#box4{
+    background-color: blue;
+    /* grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row-start: 2;
+    grid-row-end: 4; */
+    grid-row: 2/4;
+    grid-column: 2/4;
+    
+      /* grid-area: d; */
+}
+#box5{
+    background-color: green;
+   grid-row:2/3;
+   grid-column: 5/6;
+    /* grid-area: e; */
+}
+#box6{
+    background-color: green;
+    grid-row:3/4;
+   grid-column: 4/5; 
+    /* grid-area: f; */
+   
+}
+#box7{
+    background-color: green;
+      grid-row:3/4;
+   grid-column: 5/6; 
+    /* grid-area: g; */
+   
+}
+#box8{
+    background-color: green;
+       grid-row:4/5;
+   grid-column: 2/3; 
+    /* grid-area: h; */
+   
+}
+#box9{
+    background-color: blue;
+      grid-row:4/5;
+   grid-column: 3/4; 
+    /* grid-area: i; */
+
+}
+#box10{
+    background-color: green;
+      grid-row:4/6;
+   grid-column: 4/6; 
+    /* grid-area: j;
+} */
+}
+
+#box11{
+    background-color: green;
+       grid-row:5/6;
+   grid-column: 2/3; 
+    /* grid-area: k; */
+}
+#box12{
+    background-color: green;
+      grid-row:5/6;
+   grid-column: 3/4; 
+ /* grid-area: l; */
+}
+#box13{
+    background-color: green;
+      grid-row:6/7;
+   grid-column: 2/3; 
+    /* grid-area: m; */
+}
+#box14{
+    background-color: purple;
+      grid-row:6/8;
+   grid-column: 3/5; 
+    /* grid-area: n; */
+}
+#box15{
+    background-color: purple;
+      grid-row:6/7;
+   grid-column: 5/6; 
+    /* grid-area: o; */
+}
+#box16{
+    background-color: purple;
+      grid-row:6/7;
+   grid-column: 6/7; 
+    /* grid-area: p; */
+}
+#box17{
+    background-color: purple;
+      grid-row:7/8;
+   grid-column: 5/6; 
+    /* grid-area: q; */
+}
+#box18{
+    background-color: purple;
+       grid-row:8/9;
+   grid-column: 4/5; 
+    /* grid-area: r; */
+}
+

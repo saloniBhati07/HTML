@@ -1,0 +1,10 @@
+.media1{
+    background-color: rgb(241, 241, 46);
+    width: 200px;
+    height: 200px;
+}
+@media screen and (max-width-500px){
+    .media1{
+background-color: red;
+    }
+}

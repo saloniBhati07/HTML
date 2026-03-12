@@ -1,0 +1,66 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#main-section{
+    display: flex;
+    background-color: aqua;
+    padding: 10px 20px;
+}
+
+
+#Header-section{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+#logo{
+    display: flex;
+    width: 40px;
+    height: 40px;
+    background-color: blueviolet;
+    border-radius: 100%;
+    text-align: center;
+    justify-content: center;
+}
+#navigation-bar{
+    display: flex;
+    text-align: left;
+    margin-top: 10px;
+
+}
+
+#main2{
+  margin-top: 20px;
+  height: 400px;
+  width: 100%;
+    display: flex;
+}
+
+#image{
+    text-align: center;
+    margin-top: 5px;
+
+    margin-left: 20px;
+
+   
+}
+#heading{
+    margin-right: 10px;
+
+    margin-top: 50px;
+}
+#links{
+    margin-top: 10px;
+
+}
+
+#WorkProcess{
+    display: flex;
+    justify-content: center;
+}
+#main-work-section{
+    display: flex;
+    align-items: center;
+    width: 800px;
+}

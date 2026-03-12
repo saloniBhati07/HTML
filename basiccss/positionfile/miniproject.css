@@ -1,0 +1,50 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#headersec{
+    width: 100vw;
+    height: 75px;
+    display: flex;
+    background-color: beige;
+    position: sticky;
+
+}
+#comp1{
+    display: flex;
+
+}
+#lefthead{
+    display: flex;
+    position: relative;
+left:80%;  
+align-items: center;
+}
+#img{
+    text-align: center;
+    display: flex;
+    height: 30px;
+    width: 30px;
+    border-radius: 20%;
+}
+#details{
+    align-items: center;
+    display: flex;
+    font-size: small;
+    position: relative;
+    left:800px;
+    gap: 20px;
+
+}
+#Home{
+      display: flex;
+    background-color: grey;
+    justify-content: center;
+}
+#page{
+height: 100vh;
+width:100vw ;
+    background-image:url(https://img.freepik.com/free-photo/abstract-flowing-neon-wave-background_53876-101942.jpg?semt=ais_hybrid&w=740&q=80) ;
+    background-size: cover;
+    background-position: 100px;
+}

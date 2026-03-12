@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.eg1{
+width: 200px;
+    height: 200px;
+    position: relative;
+    background-color: aqua;
+    /* animation: sw 20s linear infinite;  */
+}
+h1{
+    content: "";
+    height: 4px;
+    width: 0px;
+    background-color: black;
+    position: absolute;
+    top: 25px;
+}
+.eg1:hover{
+h1{
+    animation: sw 1s linear;
+}
+}
+/* @keyframes sw {
+    0%{
+        transform: rotate(30deg);
+        background-color: blue;
+
+    }
+    50%{
+        transform: rotate(200deg);
+        background-color: red;
+    }
+    100%{
+        transform: rotate(360deg);
+        background-color: yellow;
+    }
+     */
+/* }
+ */
+ @keyframes sw {
+0%{
+    width: 0px;
+}    
+50%{
+
+}
+100%{
+width: 50px;
+}
+ }

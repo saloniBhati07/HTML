@@ -1,0 +1,21 @@
+*{
+    margin: 20px;
+}
+h1{
+    color:blue;
+}
+#headertext{
+    width: 400px;
+    background-color: black;
+    height: 400px;
+}
+.text-h1{
+    background-color: beige;
+    color: blueviolet;
+    margin: 10px;
+}
+.flex{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}

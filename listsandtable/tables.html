@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #table{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="table">
+        <table border="1"></table>
+    </div>
+    <table border>
+        <thead>
+            <th>Student Name</th>
+            <th>Student Contact</th>
+            <th>Enroll.no</th>
+            <th>Address</th>
+
+        </thead>
+        <tr>
+            <td>Saloni</td>
+            <td>9293722710</td>
+            <td>240303124</td>
+            <td>15-9-888</td>
+        </tr>
+        <tr>
+            <td>Ram</td>
+            <td>7653722710</td>
+            <td>240303125</td>
+            <td rowspan="3">19-990-450</td>
+        </tr>
+        <tr>
+            <td>man</td>
+            <td></td>
+            <td>240303127</td>
+        </tr>
+        <tr>
+               <td>woman</td>
+            <td>240303127</td> <! no of headers == no of td. or else the structure is disturbed.-->
+            <td></td>
+            
+
+        </tr>
+        <tr>
+            <td colspan="3">Fee</td>
+            <td>1600000</td>
+        </tr>
+        
+    </table>
+</body>
+</html>
